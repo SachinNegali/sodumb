@@ -4,200 +4,147 @@
  */
 
 export const site = {
-  name: "Sachin",
-  role: "Full-Stack Developer",
+  name: "Sachin N",
+  domain: "doievenmakesense.com",
   location: "Bengaluru, India",
-  email: "sachinsnegali@gmail.com",
-  github: "https://github.com/sachinnegali",
-  linkedin: "https://www.linkedin.com/in/sachin-negali-4162631a6/",
+  // Shown as a live clock on the card.
+  timeZone: "Asia/Kolkata",
+  timeZoneLabel: "IST",
+  title: "Full-stack engineer · 6 years · web & mobile",
+  bio: `Been a Founding Engineer, A failed Founder and Mostly a fullstack developer at early startups an Academic failure and an Absolute Idiot.`,
+  ownership: `Builds it, ships it, owns it end to end, especially when shit hits the fan.`,
+  bio2: `Make Terrilble life choices but good design choices`,
+  status: `Ran out of runway, not ideas. Hire me before I start another startup.`,
+  // availability: "Open to senior full-stack / React Native, remote-first",
+  availability: "",
   // Downloadable résumé (lives in /public).
   resume: "/SachinResume.pdf",
-  tagline:
+  description:
     "Full-stack engineer with 5+ years building and scaling production web and mobile applications.",
 } as const;
 
-/** Phrases cycled by the hero typewriter effect. */
-export const heroPhrases = [
-  "an Idio",
-  "a Full Stack Developer",
-] as const;
-
-/** Two-paragraph About bio. */
-export const about = [
-  "Full-stack engineer with 5+ years building and scaling production web and mobile applications across React, Next.js, React Native, and Node.js, with MongoDB, MySQL, and Redis. Founding-engineer experience owning features end to end, integrating payments, and shipping real-time systems.",
-  "Comfortable across the stack - from React/React Native front-ends to Node.js/Express services, message queues, and AWS deployments and used to owning features from design through release.",
-] as const;
-
-/** Skills, grouped for tag-style chips. */
-export const skillGroups: { title: string; items: string[] }[] = [
+export const skills: { label: string; value: string }[] = [
+  { label: "Languages", value: "JavaScript, TypeScript, ReScript, SQL" },
   {
-    title: "Languages",
-    items: ["JavaScript", "TypeScript", "ReScript", "Java (Core)", "SQL"],
+    label: "Frontend",
+    value: "React, React Native, Next.js, Expo, Redux, React Query, Tailwind",
   },
   {
-    title: "Frontend",
-    items: [
-      "React",
-      "React Native",
-      "Next.js",
-      "Redux",
-      "Expo",
-      "HTML5",
-      "CSS3",
-      "Tailwind CSS",
-      "Bootstrap",
-    ],
+    label: "Backend & real-time",
+    value: "Node, Express, WebSockets, RabbitMQ, Kafka, Redis, Payments",
   },
   {
-    title: "Backend",
-    items: ["Node.js", "Express.js", "REST APIs", "Microservices", "RabbitMQ"],
+    label: "Data & cloud",
+    value: "MongoDB, PostgreSQL, MySQL, Firebase, AWS",
   },
-  {
-    title: "Real-time",
-    items: ["WebSockets", "Server-Sent Events (SSE)", "Long Polling"],
-  },
-  {
-    title: "Databases & Cloud",
-    items: [
-      "MongoDB",
-      "MySQL",
-      "Redis",
-      "Firebase",
-      "AWS (EC2, S3, ELB, Amplify)",
-    ],
-  },
-  {
-    title: "Practices & Tools",
-    items: [
-      "Git",
-      "CI/CD",
-      "Code Review",
-      "Agile",
-      "Postman",
-      "VS Code",
-      "Android Studio",
-      "Xcode",
-    ],
-  },
+  { label: "Practice", value: "Jest, RNTL, CI/CD, Code review, Agile" },
 ];
 
-/** Work history, newest first. */
-export const experience: {
+export const contact = {
+  email: "sachinsnegali@gmail.com",
+  phone: "+91 93805 96673",
+  links: [
+    {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/sachin-negali-4162631a6",
+    },
+    { label: "GitHub", href: "https://github.com/SachinNegali" },
+    // { label: "doievenmakesense.com ↗", href: "https://doievenmakesense.com/" },
+  ],
+} as const;
+
+export const jobs: {
+  co: string;
   role: string;
-  company: string;
-  location: string;
   dates: string;
+  location?: string;
   points: string[];
-  url: string;
+  stack: string;
 }[] = [
   {
-    role: "Software Development Engineer II",
-    company: "Porter (Contract)",
-    url: "https://porter.in/",
-    location: "Bengaluru",
+    co: "THaF · Within",
+    role: "Founder & Full-Stack",
+    dates: "Dec 2025 – Present",
+    points: [
+      "Building THaF, a group-riding platform with ~200ms in-ride messaging, real-time group tracking and SOS alerts.",
+      "Running Within, a web + mobile wellness app at 1K+ monthly users.",
+      "10K+ downloads across THaF and Within combined.",
+      "Own everything end to end: product, mobile, web, backend and AWS infrastructure.",
+    ],
+    stack: "React Native, Next.js, Node, MongoDB, Redis, RabbitMQ, AWS",
+  },
+  {
+    co: "Porter",
+    role: "SDE II (Contract)",
     dates: "May 2025 – Dec 2025",
+    location: "Bengaluru",
     points: [
-      "Owned a rewards-based utilization module in React (ReScript) end to end, lifting order fulfillment by 8%.",
-      "Architected a JSON-driven configuration platform enabling non-engineering teams to manage product configurations independently.",
-      "Drove features from design through release, partnering with product and backend teams to define API contracts.",
+      "Owned a rewards-based utilization module in ReScript (React) end to end for 10K+ daily users, lifting order fulfilment by 8%.",
+      "Architected a JSON-driven RBAC configuration platform so non-engineering teams manage product configs on their own.",
+      "Drove features from design to release, defining API contracts with product and backend teams.",
     ],
+    stack: "ReScript, React, TypeScript",
   },
   {
-    role: "Founding Software Development Engineer",
-    company: "Unsweetened Beauty",
-    url: "https://www.linkedin.com/company/unsweetened-beauty/",
-    location: "Remote",
+    co: "Unsweetened Beauty",
+    role: "Founding SDE",
     dates: "Mar 2023 – Feb 2025",
+    location: "Remote",
     points: [
-      "First engineering hire; built the company's cross-platform mobile app from scratch (React Native, Redux), which won Google Play's Hidden Gem award in 2023.",
-      "Developed multiple production web applications from the ground up with React, Node.js, and MySQL.",
+      "First engineering hire. Built the React Native app from scratch: Google Play Hidden Gem 2023, 30K downloads, 12K MAU.",
+      "Built two production web apps from the ground up on React, Node and MySQL.",
       "Integrated secure payment gateways across web and mobile.",
-      "Set early engineering standards and partnered with co-founders, designers, and product managers.",
+      "Set early engineering standards alongside the co-founders, design and product.",
     ],
+    stack: "React Native, Redux, React, Node, MySQL, Redis, Kafka, Payments",
   },
   {
-    role: "Software Development Engineer",
-    company: "LogiPe Fintech Pvt. Ltd",
-    url: "https://www.linkedin.com/company/logipe/",
-    location: "Bengaluru",
+    co: "LogiPe Fintech",
+    role: "SDE",
     dates: "Aug 2022 – Mar 2023",
+    location: "Bengaluru",
     points: [
-      "Built web (React) and cross-platform iOS/Android (React Native) apps powering core fintech features, using Redux across complex, multi-step transaction flows.",
-      "Built key modules and integrated payment gateways, third-party libraries, and REST APIs.",
+      "Built React web and React Native iOS/Android apps powering core fintech features for 20K+ customers.",
+      "Used Redux across complex, multi-step transaction flows.",
+      "Built key modules and integrated payment gateways, third-party SDKs and REST APIs.",
     ],
+    stack: "React, React Native, Redux, REST, Payments",
   },
   {
-    role: "Software Development Engineer",
-    company: "LetsEndorse Development",
-    url: "https://www.linkedin.com/company/letsendorse/",
-    location: "Bengaluru",
+    co: "LetsEndorse",
+    role: "SDE",
     dates: "Apr 2021 – Aug 2022",
-    points: [
-      "Prototyped and shipped microservices-based web and mobile applications in close partnership with UX designers.",
-      "Independently delivered multiple production applications using React, React Native, Node.js, and MongoDB.",
-    ],
-  },
-  {
-    role: "Frontend Developer Intern",
-    company: "OwnersTown",
-    url: "https://www.linkedin.com/company/ownerstown/",
     location: "Bengaluru",
-    dates: "Dec 2020 – Mar 2021",
     points: [
-      "Built responsive websites with React and Bootstrap, and reusable mobile components with React Native and Expo.",
+      "Sole engineer on 2 production apps, from data model to UI.",
+      "Prototyped and shipped microservices-based web and mobile apps in close partnership with UX designers.",
     ],
+    stack: "React, React Native, Node, MongoDB",
   },
 ];
 
-/** Featured projects. */
 export const projects: {
-  title: string;
+  name: string;
   url: string;
-  description: string;
-  tech: string[];
+  href: string;
+  /** Path in /public to a screenshot; leave undefined to show the placeholder. */
+  image?: string;
+  desc: string;
+  stack: string;
 }[] = [
   {
-    title: "THaF",
-    url: "https://www.tankhalfull.com/",
-    description:
-      "Group riding companion app offering navigation, real-time group tracking, invite-only rides, SOS alerts, instant messaging, expense management, and high-resolution media sharing.",
-    tech: [
-      "React",
-      "React Native",
-      "Express.js",
-      "Node.js",
-      "MongoDB",
-      "Redis",
-      "RabbitMQ",
-      "WebSockets",
-      "SSE",
-      "Long Polling",
-      "AWS (EC2, S3)",
-    ],
+    name: "THaF",
+    url: "tankhalfull.com",
+    href: "https://tankhalfull.com",
+    desc: "Group riding app: navigation, real-time group tracking, invite-only rides, SOS alerts, chat, expenses and media sharing.",
+    stack:
+      "React · React Native · Node · MongoDB · Redis · RabbitMQ · WebSockets · SSE · AWS",
   },
   {
-    title: "Within",
-    url: "https://app.withinapp.com",
-    description:
-      "Wellness app for web and mobile offering guided meditation, journaling, focus challenges, and study rooms.",
-    tech: [
-      "Next.js",
-      "React Native",
-      "Redux",
-      "Express.js",
-      "Node.js",
-      "MongoDB",
-      "AWS",
-      "Razorpay",
-    ],
+    name: "Within",
+    url: "app.withinapp.com",
+    href: "https://app.withinapp.com",
+    desc: "Wellness app for web and mobile: guided meditation, journaling, focus challenges and study rooms.",
+    stack: "Next.js · React Native · Redux · Node · MongoDB · AWS · Razorpay",
   },
 ];
-
-/** Anchor targets for the navbar. */
-export const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Experience", href: "#experience" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
-] as const;

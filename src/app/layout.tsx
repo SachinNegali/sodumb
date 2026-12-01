@@ -1,57 +1,44 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Caveat, Kalam } from "next/font/google";
+import { Bricolage_Grotesque, JetBrains_Mono } from "next/font/google";
 import { site } from "@/content";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const display = Bricolage_Grotesque({
+  variable: "--font-display",
   subsets: ["latin"],
+  axes: ["opsz"],
   display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const mono = JetBrains_Mono({
+  variable: "--font-mono",
   subsets: ["latin"],
+  weight: ["400", "500"],
   display: "swap",
 });
 
-// Hand-drawn / sketchbook typography.
-const caveat = Caveat({
-  variable: "--font-caveat",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  display: "swap",
-});
-
-const kalam = Kalam({
-  variable: "--font-kalam",
-  subsets: ["latin"],
-  weight: ["300", "400", "700"],
-  display: "swap",
-});
-
-const title = `${site.name} — ${site.role}`;
+const title = `${site.name} — Full-stack engineer`;
 
 export const metadata: Metadata = {
   title,
-  description: site.tagline,
+  description: site.description,
   authors: [{ name: site.name }],
   openGraph: {
     title,
-    description: site.tagline,
+    description: site.description,
     type: "website",
     siteName: title,
   },
   twitter: {
     card: "summary_large_image",
     title,
-    description: site.tagline,
+    description: site.description,
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#fbf7ec",
-  colorScheme: "light",
+  themeColor: "#17171a",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({
@@ -60,13 +47,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${caveat.variable} ${kalam.variable} h-full antialiased`}
-    >
-      <body className="min-h-full bg-sketch-paper text-sketch-ink">
-        {children}
-      </body>
+    <html lang="en" className={`${display.variable} ${mono.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }
