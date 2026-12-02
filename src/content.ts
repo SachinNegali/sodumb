@@ -62,13 +62,13 @@ export const jobs: {
   stack: string;
 }[] = [
   {
-    co: "THaF · Within",
+    co: "Within & THaF",
     role: "Founder & Full-Stack",
     dates: "Dec 2025 – Present",
     points: [
       "Building THaF, a group-riding platform with ~200ms in-ride messaging, real-time group tracking and SOS alerts.",
       "Running Within, a web + mobile wellness app at 1K+ monthly users.",
-      "10K+ downloads across THaF and Within combined.",
+      "10K+ downloads across Within and THaF combined.",
       "Own everything end to end: product, mobile, web, backend and AWS infrastructure.",
     ],
     stack: "React Native, Next.js, Node, MongoDB, Redis, RabbitMQ, AWS",
@@ -91,8 +91,8 @@ export const jobs: {
     dates: "Mar 2023 – Feb 2025",
     location: "Remote",
     points: [
-      "First engineering hire. Built the React Native app from scratch: Google Play Hidden Gem 2023, 30K downloads, 12K MAU.",
-      "Built two production web apps from the ground up on React, Node and MySQL.",
+      "First engineering hire. Built the React Native app from scratch: Google Play Hidden Gem 2023.",
+      "Built and scaled two production web apps from the ground up on React, Node and MySQL.",
       "Integrated secure payment gateways across web and mobile.",
       "Set early engineering standards alongside the co-founders, design and product.",
     ],

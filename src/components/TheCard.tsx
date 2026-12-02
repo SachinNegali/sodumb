@@ -146,7 +146,7 @@ export default function TheCard() {
           <article className="job" key={j.co}>
             <span className="dates">
               {j.dates}
-              {j.location && ` · ${j.location}`}
+              {j.location && `  [${j.location}]`}
             </span>
             <span className="co">{j.co}</span>
             <span className="title">{j.role}</span>
