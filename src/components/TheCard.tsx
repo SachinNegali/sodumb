@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useSyncExternalStore } from "react";
+import { Fragment, useEffect, useRef, useSyncExternalStore } from "react";
 import type { PointerEvent } from "react";
 import { contact, jobs, site, skills } from "@/content";
 
@@ -143,12 +143,21 @@ export default function TheCard() {
           Work & Ventures
         </h2>
         {jobs.map((j) => (
-          <article className="job" key={j.co}>
+          <article className="job" key={j.co.map((c) => c.name).join()}>
             <span className="dates">
               {j.dates}
               {j.location && `  [${j.location}]`}
             </span>
-            <span className="co">{j.co}</span>
+            <span className="co">
+              {j.co.map((c, i) => (
+                <Fragment key={c.href}>
+                  {i > 0 && " & "}
+                  <a href={c.href} target="_blank" rel="noopener noreferrer">
+                    {c.name}
+                  </a>
+                </Fragment>
+              ))}
+            </span>
             <span className="title">{j.role}</span>
             <ul className="points">
               {j.points.map((pt) => (

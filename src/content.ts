@@ -54,7 +54,8 @@ export const contact = {
 } as const;
 
 export const jobs: {
-  co: string;
+  // Company name(s) shown on the card, each linking out (links from the résumé).
+  co: { name: string; href: string }[];
   role: string;
   dates: string;
   location?: string;
@@ -62,7 +63,10 @@ export const jobs: {
   stack: string;
 }[] = [
   {
-    co: "Within & THaF",
+    co: [
+      { name: "Within", href: "https://app.withinapp.com/" },
+      { name: "THaF", href: "https://www.tankhalfull.com/" },
+    ],
     role: "Founder & Full-Stack",
     dates: "Dec 2025 – Present",
     points: [
@@ -74,7 +78,7 @@ export const jobs: {
     stack: "React Native, Next.js, Node, MongoDB, Redis, RabbitMQ, AWS",
   },
   {
-    co: "Porter",
+    co: [{ name: "Porter", href: "https://porter.in/" }],
     role: "SDE II (Contract)",
     dates: "May 2025 – Dec 2025",
     location: "Bengaluru",
@@ -86,7 +90,12 @@ export const jobs: {
     stack: "ReScript, React, TypeScript",
   },
   {
-    co: "Unsweetened Beauty",
+    co: [
+      {
+        name: "Unsweetened Beauty",
+        href: "https://www.linkedin.com/company/unsweetened-beauty/",
+      },
+    ],
     role: "Founding SDE",
     dates: "Mar 2023 – Feb 2025",
     location: "Remote",
@@ -99,7 +108,9 @@ export const jobs: {
     stack: "React Native, Redux, React, Node, MySQL, Redis, Kafka, Payments",
   },
   {
-    co: "LogiPe Fintech",
+    co: [
+      { name: "LogiPe Fintech", href: "https://www.linkedin.com/company/logipe/" },
+    ],
     role: "SDE",
     dates: "Aug 2022 – Mar 2023",
     location: "Bengaluru",
@@ -111,7 +122,9 @@ export const jobs: {
     stack: "React, React Native, Redux, REST, Payments",
   },
   {
-    co: "LetsEndorse",
+    co: [
+      { name: "LetsEndorse", href: "https://www.linkedin.com/company/letsendorse/" },
+    ],
     role: "SDE",
     dates: "Apr 2021 – Aug 2022",
     location: "Bengaluru",

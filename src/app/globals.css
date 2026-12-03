@@ -223,6 +223,16 @@ a:hover {
   font: 800 28px/1 var(--display);
   letter-spacing: -0.02em;
 }
+.job .co a {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--line-paper);
+  text-underline-offset: 4px;
+}
+.job .co a:hover {
+  opacity: 1;
+  text-decoration-color: currentColor;
+}
 .job .title {
   font: 500 14px var(--display);
 }
