@@ -31,18 +31,14 @@ export const skills: { label: string; value: string }[] = [
   },
   {
     label: "Backend & real-time",
-    value: "Node, Express, WebSockets, RabbitMQ, Kafka, Redis, Payments",
+    value:
+      "Node, Express, Distributed systems, WebSockets, RabbitMQ, Kafka, Redis, Payments",
   },
   {
     label: "Data & cloud",
     value: "MongoDB, PostgreSQL, MySQL, Firebase, AWS",
   },
-  {
-    label: "Systems & architecture",
-    value:
-      "Distributed systems, Microservices, Event-driven architecture, Message queues, Pub/sub, Caching, API design, System design",
-  },
-  { label: "Practice", value: "Jest, RNTL, CI/CD, Code review, Agile" },
+  { label: "Misc", value: "Jest, RNTL, CI/CD, Code review, Agile" },
 ];
 
 export const contact = {
@@ -114,7 +110,10 @@ export const jobs: {
   },
   {
     co: [
-      { name: "LogiPe Fintech", href: "https://www.linkedin.com/company/logipe/" },
+      {
+        name: "LogiPe Fintech",
+        href: "https://www.linkedin.com/company/logipe/",
+      },
     ],
     role: "SDE",
     dates: "Aug 2022 – Mar 2023",
@@ -128,7 +127,10 @@ export const jobs: {
   },
   {
     co: [
-      { name: "LetsEndorse", href: "https://www.linkedin.com/company/letsendorse/" },
+      {
+        name: "LetsEndorse",
+        href: "https://www.linkedin.com/company/letsendorse/",
+      },
     ],
     role: "SDE",
     dates: "Apr 2021 – Aug 2022",
