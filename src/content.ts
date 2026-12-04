@@ -37,6 +37,11 @@ export const skills: { label: string; value: string }[] = [
     label: "Data & cloud",
     value: "MongoDB, PostgreSQL, MySQL, Firebase, AWS",
   },
+  {
+    label: "Systems & architecture",
+    value:
+      "Distributed systems, Microservices, Event-driven architecture, Message queues, Pub/sub, Caching, API design, System design",
+  },
   { label: "Practice", value: "Jest, RNTL, CI/CD, Code review, Agile" },
 ];
 
